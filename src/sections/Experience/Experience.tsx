@@ -12,8 +12,7 @@ export function Experience() {
       <div className="container">
         <SectionHeader
           label="EXPERIENCE"
-          title="Operating critical systems"
-          secondLine="across cloud environments."
+          title="Leading engineering across cloud, reliability and security."
         />
 
         <div className="experience-list">
@@ -30,7 +29,33 @@ export function Experience() {
               <div className="experience-item__content">
                 <h3>{item.role}</h3>
 
-                <p>{item.description}</p>
+                {(item.company || item.period || item.workArrangement) && (
+                  <dl className="experience-item__employment" aria-label="Employment details">
+                    {item.company && (
+                      <div>
+                        <dt>Company</dt>
+                        <dd className="experience-item__company">{item.company}</dd>
+                      </div>
+                    )}
+                    {item.period && (
+                      <div>
+                        <dt>Period</dt>
+                        <dd>
+                          <time dateTime={item.period.start.dateTime}>{item.period.start.label}</time>
+                          {" – "}
+                          <time dateTime={item.period.end.dateTime}>{item.period.end.label}</time>
+                        </dd>
+                      </div>
+                    )}
+                    {item.workArrangement && (
+                      <div><dt>Work arrangement</dt><dd>{item.workArrangement}</dd></div>
+                    )}
+                  </dl>
+                )}
+
+                {item.description.split("\n\n").map((paragraph) => (
+                  <p key={paragraph}>{paragraph}</p>
+                ))}
 
                 <div className="experience-item__tags">
                   {item.highlights.map((highlight) => (

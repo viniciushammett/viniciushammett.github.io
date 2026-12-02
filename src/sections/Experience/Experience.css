@@ -11,7 +11,7 @@
 
   display: grid;
 
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 220px minmax(0, 1fr);
 
   gap: var(--space-5);
 
@@ -33,6 +33,8 @@
 
 .experience-item__content {
   max-width: var(--content-width);
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 
 .experience-item__content h3 {
@@ -47,6 +49,39 @@
   color: var(--color-text-muted);
 
   line-height: 1.75;
+}
+
+.experience-item__content > p + p {
+  margin-top: var(--space-2);
+}
+
+.experience-item__employment {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  margin: 0 0 var(--space-3);
+  line-height: 1.6;
+}
+
+.experience-item__employment > div {
+  min-width: 0;
+}
+
+.experience-item__employment dt {
+  color: var(--color-text-subtle);
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+
+.experience-item__employment dd {
+  margin: 4px 0 0;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.experience-item__employment .experience-item__company {
+  color: var(--color-text);
+  font-weight: 650;
 }
 
 .experience-item__tags {

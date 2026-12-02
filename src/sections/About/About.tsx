@@ -10,15 +10,13 @@ export function About() {
       <div className="container">
         <SectionHeader
           label="ABOUT"
-          title="Engineering platforms"
-          secondLine="built for real-world operations."
+          title="Cloud, reliability & security."
         />
 
         <div className="about">
           <p className="about__lead">
-            I work at the intersection of Site Reliability, Platform
-            Engineering and Cloud Infrastructure, helping teams operate
-            production systems with greater confidence.
+            My work connects Cloud, Site Reliability Engineering,
+            Platform Engineering and cybersecurity.
           </p>
 
           <div className="about__copy">
@@ -29,10 +27,10 @@ export function About() {
             </p>
 
             <p>
-              I focus on reducing operational complexity, improving
-              reliability and building platforms that give engineering
-              teams clearer, safer and more repeatable paths to
-              production.
+              I approach security as part of system design and operation,
+              alongside reliability, automation and developer experience.
+              The goal is to reduce operational complexity and give teams
+              safer, more repeatable paths to production.
             </p>
           </div>
         </div>

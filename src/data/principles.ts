@@ -24,4 +24,8 @@ export const principles: Principle[] = [
     id: "05",
     title: "Every incident should leave the system better understood and more resilient.",
   },
+  {
+    id: "06",
+    title: "Security should be engineered into every layer, not treated as a final checkpoint.",
+  },
 ]

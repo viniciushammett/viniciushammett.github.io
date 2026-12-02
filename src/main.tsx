@@ -1,7 +1,8 @@
 import { StrictMode } from "react"
-import { createRoot } from "react-dom/client"
+import { createRoot, hydrateRoot } from "react-dom/client"
 
 import App from "./App"
+import { resolveRoute } from "./routes"
 
 import "./styles/tokens.css"
 import "./styles/global.css"
@@ -13,8 +14,14 @@ if (!root) {
   throw new Error("Root element not found")
 }
 
-createRoot(root).render(
+const app = (
   <StrictMode>
-    <App />
-  </StrictMode>,
+    <App route={resolveRoute(window.location.pathname)} />
+  </StrictMode>
 )
+
+if (root.hasChildNodes()) {
+  hydrateRoot(root, app)
+} else {
+  createRoot(root).render(app)
+}

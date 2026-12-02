@@ -26,14 +26,14 @@
 .button--primary {
   color: #ffffff;
 
-  background: var(--color-primary);
+  background: var(--color-primary-action);
 
   box-shadow:
     0 10px 30px rgba(139, 92, 246, 0.14);
 }
 
 .button--primary:hover {
-  background: var(--color-primary-hover);
+  background: var(--color-primary-action-hover);
 
   box-shadow:
     0 14px 36px rgba(139, 92, 246, 0.2);

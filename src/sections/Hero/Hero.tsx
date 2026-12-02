@@ -1,6 +1,7 @@
 import { ArchitecturePanel } from "../../components/ArchitecturePanel/ArchitecturePanel"
 import { Button } from "../../components/Button/Button"
 import { links } from "../../config/links"
+import { professionalIdentity } from "../../config/site"
 import "./Hero.css"
 
 export function Hero() {
@@ -11,26 +12,32 @@ export function Hero() {
       aria-labelledby="hero-title"
     >
       <div className="hero__copy">
-        <span className="hero__eyebrow">
-          SITE RELIABILITY / PLATFORM ENGINEER
-        </span>
+        <p className="hero__name">{professionalIdentity.name}</p>
 
         <h1 id="hero-title">
-          Building reliable
+          Principal
           <br />
-          platforms for
-          <br />
-          <span>production at scale.</span>
+          <span>DevSecOps</span> Engineer
         </h1>
 
+        <p className="hero__headline">
+          {professionalIdentity.supportingHeadline}
+        </p>
         <p className="hero__description">
-          I design and operate cloud-native platforms with a focus on
-          reliability, observability, automation and developer experience.
+          {professionalIdentity.summary}
         </p>
 
         <div className="hero__actions">
           <Button href="#projects">
             View Engineering Work
+          </Button>
+
+          <Button
+            href={links.linkedin}
+            variant="secondary"
+            external
+          >
+            LinkedIn
           </Button>
 
           <Button

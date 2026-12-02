@@ -5,9 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "npm run typecheck && node scripts/build-site.mjs",
+    "build:local": "npm run typecheck && node scripts/build-site.mjs --include-development",
+    "typecheck": "tsc -b",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "preview:local": "vite preview --outDir dist-local",
+    "validate": "node scripts/verify-site.mjs",
+    "validate:local": "node scripts/verify-site.mjs --include-development"
   },
   "dependencies": {
     "react": "^19.2.8",

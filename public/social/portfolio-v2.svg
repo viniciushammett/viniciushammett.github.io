@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Vinicius Teixeira | Principal DevSecOps Engineer</title>
+  <desc id="description">Engineering secure and resilient platforms. A dark and purple portfolio card with a cloud, security and reliability diagram.</desc>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#8b5cf6" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#09090e" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c4b5fd" stroke-opacity="0.06" />
+    </pattern>
+  </defs>
+  <path fill="#09090e" d="M0 0h1200v630H0z" />
+  <ellipse cx="1010" cy="270" rx="480" ry="430" fill="url(#glow)" />
+  <path fill="url(#grid)" d="M780 0h420v630H780z" />
+  <path fill="#8b5cf6" d="M72 70h56v5H72z" />
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="72" y="133" fill="#f4f4f5" font-size="30" font-weight="600">Vinicius Teixeira</text>
+    <text x="72" y="242" fill="#f4f4f5" font-size="62" font-weight="700" letter-spacing="-2">Principal</text>
+    <text x="72" y="320" fill="#c4b5fd" font-size="62" font-weight="700" letter-spacing="-2">DevSecOps Engineer</text>
+    <text x="72" y="390" fill="#f4f4f5" font-size="27">Engineering secure and resilient platforms.</text>
+    <text x="72" y="450" fill="#a1a1aa" font-size="18" letter-spacing="1">CLOUD · RELIABILITY · AUTOMATION · SECURITY</text>
+    <path d="M72 518h1056" stroke="#23232f" />
+    <text x="72" y="565" fill="#a1a1aa" font-size="22">viniciushammett.github.io</text>
+    <text x="1077" y="565" fill="#c4b5fd" font-size="27" font-weight="700">VT.</text>
+    <g fill="#0f0f17" stroke="#3f3f52">
+      <rect x="866" y="142" width="262" height="86" rx="12" />
+      <rect x="866" y="270" width="262" height="86" rx="12" stroke="#8b5cf6" />
+      <rect x="866" y="398" width="262" height="86" rx="12" />
+    </g>
+    <g fill="#c4b5fd" text-anchor="middle" font-size="20" font-weight="600" letter-spacing="1">
+      <text x="997" y="193">CLOUD</text>
+      <text x="997" y="321">SECURITY</text>
+      <text x="997" y="449">RELIABILITY</text>
+    </g>
+    <path d="M997 230v38m0 90v38" stroke="#8b5cf6" stroke-width="2" />
+  </g>
+</svg>

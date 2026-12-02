@@ -3,10 +3,10 @@ import { links } from "../../config/links"
 import "./Contact.css"
 
 const opportunityAreas = [
-  "Site Reliability Engineering",
+  "DevSecOps Engineering",
+  "Security Engineering",
   "Platform Engineering",
-  "Cloud Infrastructure",
-  "DevOps Engineering",
+  "Site Reliability Engineering",
 ]
 
 export function Contact() {
@@ -28,10 +28,8 @@ export function Contact() {
           </h2>
 
           <p>
-            Open to opportunities in Site Reliability, Platform
-            Engineering, Cloud Infrastructure and DevOps, with a focus
-            on production systems, automation and operational
-            excellence.
+            Open to Principal DevSecOps opportunities that bring platform
+            delivery, production reliability and security engineering together.
           </p>
 
           <div className="contact__actions">

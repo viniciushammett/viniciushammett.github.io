@@ -1,9 +1,9 @@
 import "./ArchitecturePanel.css"
 
 const platform = [
+  "CI/CD & GitOps",
   "Kubernetes",
   "Terraform",
-  "GitOps",
 ]
 
 const reliability = [
@@ -18,42 +18,41 @@ const cloud = [
   "AWS",
 ]
 
+const security = [
+  "Security Gates",
+  "IAM",
+  "Hardening",
+]
+
+const lifecycle = ["Developer", "Secure Delivery", "Cloud Platform", "Production"]
+
 export function ArchitecturePanel() {
   return (
     <aside
       className="architecture-panel"
-      aria-label="Engineering focus"
+      aria-label="Conceptual engineering system with security integrated throughout delivery"
     >
       <div className="architecture-panel__header">
         <span>ENGINEERING SYSTEM</span>
 
         <div className="architecture-panel__status">
           <span aria-hidden="true" />
-          Operational
+          Conceptual model
         </div>
       </div>
 
-      <div className="architecture-panel__flow">
-        <div className="architecture-node">
-          Developer
-        </div>
-
-        <span className="architecture-arrow">
-          ↓
-        </span>
-
-        <div className="architecture-node architecture-node--primary">
-          Platform
-        </div>
-
-        <span className="architecture-arrow">
-          ↓
-        </span>
-
-        <div className="architecture-node">
-          Production
-        </div>
-      </div>
+      <ol className="architecture-panel__flow" role="list" aria-label="Delivery lifecycle">
+        {lifecycle.map((stage, index) => (
+          <li key={stage}>
+            {index > 0 && (
+              <span className="architecture-arrow" aria-hidden="true">↓</span>
+            )}
+            <div className={`architecture-node ${index === 1 ? "architecture-node--primary" : ""}`}>
+              {stage}
+            </div>
+          </li>
+        ))}
+      </ol>
 
       <div className="architecture-panel__grid">
         <div>
@@ -82,6 +81,13 @@ export function ArchitecturePanel() {
           </span>
 
           {cloud.map((item) => (
+            <span key={item}>{item}</span>
+          ))}
+        </div>
+
+        <div>
+          <span className="architecture-panel__label">SECURITY</span>
+          {security.map((item) => (
             <span key={item}>{item}</span>
           ))}
         </div>

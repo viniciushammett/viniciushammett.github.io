@@ -56,6 +56,7 @@
   justify-content: space-between;
 
   gap: var(--space-2);
+  flex-wrap: wrap;
 
   color: var(--color-text-subtle);
 
@@ -87,14 +88,24 @@
 }
 
 .architecture-panel__flow {
-  min-height: 240px;
+  min-height: 300px;
+  margin: 0;
+  padding: var(--space-3) 0;
+  list-style: none;
 
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
 
-  gap: 12px;
+  gap: 10px;
+}
+
+.architecture-panel__flow li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
 }
 
 .architecture-node {
@@ -129,7 +140,7 @@
 .architecture-panel__grid {
   display: grid;
 
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 
   gap: var(--space-2);
 

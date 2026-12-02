@@ -22,6 +22,7 @@ const proof = [
 export function Proof() {
   return (
     <section
+      id="professional-metrics"
       className="proof section--bordered"
       aria-label="Professional experience summary"
     >

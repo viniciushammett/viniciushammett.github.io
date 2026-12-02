@@ -1,0 +1,244 @@
+.case-study-topics {
+  list-style: none;
+}
+
+.case-study-topics > li {
+  margin-top: var(--space-4);
+}
+
+.case-study-topics h3,
+.case-study-checklist h3,
+.case-study-steps h3,
+.risk-remediation h3,
+.remediation-roadmap h3 {
+  margin-bottom: var(--space-2);
+  font-size: 1.18rem;
+  line-height: 1.4;
+}
+
+.risk-remediation-list {
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.remediation-roadmap,
+.case-study-steps {
+  margin: var(--space-4) 0 0;
+  padding-left: var(--space-3);
+}
+
+.remediation-roadmap > li::marker,
+.case-study-steps > li::marker {
+  color: var(--color-primary-soft);
+  font-weight: 700;
+}
+
+.risk-remediation {
+  margin-bottom: var(--space-3);
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.risk-remediation dl {
+  margin: 0;
+}
+
+.risk-remediation dl > div {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: var(--space-2);
+  padding-top: var(--space-2);
+  margin-top: var(--space-2);
+  border-top: 1px solid var(--color-border);
+}
+
+.risk-remediation dt {
+  color: var(--color-primary-soft);
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+
+.risk-remediation dd {
+  margin: 0;
+}
+
+.risk-remediation dd,
+.remediation-roadmap li {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.risk-remediation ul,
+.remediation-roadmap ul {
+  padding-left: 1.15rem;
+}
+
+.risk-remediation ul li + li,
+.remediation-roadmap ul li + li {
+  margin-top: var(--space-1);
+}
+
+.remediation-roadmap > li + li,
+.case-study-steps > li + li {
+  margin-top: var(--space-4);
+}
+
+.remediation-roadmap h3 {
+  color: var(--color-text);
+}
+
+.remediation-roadmap h3 span {
+  color: var(--color-primary-soft);
+}
+
+.reference-architecture {
+  margin: var(--space-4) 0;
+}
+
+.reference-architecture__viewport {
+  max-width: 100%;
+  overflow-x: auto;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.reference-architecture__viewport:focus-visible {
+  outline: 2px solid var(--color-primary-soft);
+  outline-offset: 4px;
+}
+
+.reference-architecture__svg {
+  display: block;
+  width: 100%;
+  min-width: 720px;
+  height: auto;
+  font-family: var(--font-body);
+}
+
+.reference-architecture__boundary {
+  fill: none;
+  stroke: var(--color-text-muted);
+  stroke-dasharray: 6 5;
+  stroke-width: 1.5;
+}
+
+.reference-architecture__zone-label {
+  fill: var(--color-primary-soft);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+.reference-architecture__node {
+  fill: var(--color-surface-raised);
+  stroke: var(--color-text-subtle);
+}
+
+.reference-architecture__node--emphasis {
+  stroke: var(--color-primary-soft);
+  stroke-width: 1.5;
+}
+
+.reference-architecture__node-label {
+  fill: var(--color-text);
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.reference-architecture__node-detail {
+  fill: var(--color-text-muted);
+  font-size: 14px;
+}
+
+.reference-architecture__connection {
+  fill: none;
+  stroke: var(--color-primary-soft);
+  stroke-width: 1.5;
+}
+
+.reference-architecture__arrow {
+  fill: var(--color-primary-soft);
+}
+
+.case-study-checklist {
+  margin-top: var(--space-4);
+}
+
+.case-study-checklist ul {
+  padding-left: 1.25rem;
+  color: var(--color-text-muted);
+  line-height: 1.8;
+}
+
+.case-study-checklist li + li {
+  margin-top: var(--space-2);
+}
+
+.reference-architecture__connection--unnecessary {
+  stroke-dasharray: 9 5;
+}
+
+.reference-architecture__connection--monitoring {
+  stroke-dasharray: 2 6;
+}
+
+.reference-architecture__connection-label {
+  fill: var(--color-primary-soft);
+  stroke: var(--color-bg);
+  stroke-width: 6;
+  stroke-linejoin: round;
+  paint-order: stroke;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.reference-architecture__legend {
+  margin-block: var(--space-2);
+  list-style: none;
+  color: var(--color-text-muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+.reference-architecture__legend li {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.reference-architecture__legend-line {
+  flex: 0 0 36px;
+  border-top: 2px solid var(--color-primary-soft);
+}
+
+.reference-architecture__legend-line--unnecessary {
+  border-top-style: dashed;
+}
+
+.reference-architecture__legend-line--monitoring {
+  border-top-style: dotted;
+}
+
+.reference-architecture figcaption,
+.reference-architecture .reference-architecture__hint {
+  margin-block: var(--space-2);
+  color: var(--color-text-muted);
+  font-size: 0.86rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 620px) {
+  .risk-remediation dl > div {
+    grid-template-columns: 1fr;
+    gap: var(--space-1);
+  }
+
+  .risk-remediation {
+    padding: var(--space-2);
+  }
+}

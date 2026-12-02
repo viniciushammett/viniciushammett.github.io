@@ -4,12 +4,11 @@ import "./Principles.css"
 
 export function Principles() {
   return (
-    <section className="section section--bordered">
+    <section id="principles" className="section section--bordered">
       <div className="container">
         <SectionHeader
           label="ENGINEERING PRINCIPLES"
-          title="How I approach"
-          secondLine="reliability and platform work."
+          title="How I approach engineering."
         />
 
         <div className="principles">
